@@ -120,6 +120,7 @@ Read the page image directly, which handles layouts and handwriting that break c
 ## Information extraction
 
 - [LangExtract](https://github.com/google/langextract) - Extracts entities and fields from long text with an LLM, linking every value to its exact source span.
+- [Unstract](https://github.com/Zipstack/unstract) - Self-hosted platform for LLM extraction from documents: define the fields in Prompt Studio with natural-language prompts, then deploy as an API or ETL pipeline. Works with hosted models or local ones through Ollama (AGPL-3.0).
 - [Tallymark](https://github.com/alleyxd/Tallymark) - Receipts and invoices to validated JSON with a local VLM and constrained decoding, with a benchmark on CORD. *(maintainer's project)*
 
 ## Benchmarks and datasets
