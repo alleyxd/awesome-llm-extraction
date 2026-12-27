@@ -103,6 +103,7 @@ Read the page image directly, which handles layouts and handwriting that break c
 - [DeepSeek-OCR](https://github.com/deepseek-ai/DeepSeek-OCR) - OCR model that compresses page images into few vision tokens for long documents.
 - [Unlimited-OCR](https://github.com/baidu/Unlimited-OCR) - Baidu's OCR model built on DeepSeek-OCR for very long documents: version 2 parses hundreds of pages in one pass with a fixed-size attention window. Runs on Transformers or SGLang.
 - [MiniCPM-OCR](https://github.com/OpenBMB/MiniCPM-OCR) - OpenBMB's 1.3B document parsing model for text, tables, formulas and charts, with key information extraction. Runs on vLLM, SGLang, llama.cpp and Ollama.
+- [WeVisDoc](https://github.com/Tencent/WeVisDoc) - Tencent's 2B and 4B page parsers fine-tuned from Qwen3-VL: a page image to Markdown with LaTeX formulas and HTML tables. Apache-2.0, runs on Transformers or vLLM.
 - [dots.ocr](https://github.com/studio-dots-ai/dots.ocr) - Single VLM for multilingual layout detection and content recognition.
 - [Zerox](https://github.com/getomni-ai/zerox) - Sends each page to a vision model and returns Markdown; works with hosted or local VLMs.
 
